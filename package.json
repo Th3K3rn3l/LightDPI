@@ -1,0 +1,8 @@
+{
+  "name": "lightdpi",
+  "version": "0.1.4",
+  "description": "High-performance L7 network sniffer",
+  "scripts": {
+    "build": "mkdir -p build && cd build && cmake .. && make"
+  }
+}
